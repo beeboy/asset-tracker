@@ -3,295 +3,295 @@
   "symbol": "NVDA",
   "currency": "USD",
   "name": "NVIDIA Corporation",
-  "regular": 156.67,
-  "regular_time": 1796158800,
-  "prev_close": 152.55,
-  "pre": null,
-  "post": null,
-  "last": 156.67,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197006
+  "regular": 151.72,
+  "regular_time": 1796245200,
+  "prev_close": 156.42,
+  "pre": 153.12,
+  "post": 151.51,
+  "last": 151.51,
+  "last_time": 1796247268,
+  "last_session": "post",
+  "fetched": 1796247275
  },
  "SGOV": {
   "symbol": "SGOV",
   "currency": "USD",
   "name": "iShares 0-3 Month Treasury Bond ETF",
-  "regular": 100.4,
-  "regular_time": 1796158803,
-  "prev_close": 100.387,
-  "pre": null,
-  "post": null,
-  "last": 100.4,
-  "last_time": 1796158803,
-  "last_session": "regular",
-  "fetched": 1796197006
+  "regular": 100.42,
+  "regular_time": 1796245216,
+  "prev_close": 100.4,
+  "pre": 100.42,
+  "post": 100.42,
+  "last": 100.42,
+  "last_time": 1796247251,
+  "last_session": "post",
+  "fetched": 1796247275
  },
  "SPCX": {
   "symbol": "SPCX",
   "currency": "USD",
   "name": "Space Exploration Technologies Corp.",
-  "regular": 137.5,
-  "regular_time": 1796158801,
-  "prev_close": 137.92,
-  "pre": null,
-  "post": null,
-  "last": 137.5,
-  "last_time": 1796158801,
-  "last_session": "regular",
-  "fetched": 1796197006
+  "regular": 139.87,
+  "regular_time": 1796245200,
+  "prev_close": 137.5,
+  "pre": 135.2953,
+  "post": 139.1,
+  "last": 139.1,
+  "last_time": 1796247245,
+  "last_session": "post",
+  "fetched": 1796247275
  },
  "TSLA": {
   "symbol": "TSLA",
   "currency": "USD",
   "name": "Tesla, Inc.",
-  "regular": 424.46,
-  "regular_time": 1796158800,
-  "prev_close": 413.73,
-  "pre": null,
-  "post": null,
-  "last": 424.46,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197006
+  "regular": 424.59,
+  "regular_time": 1796245200,
+  "prev_close": 424.46,
+  "pre": 420.0,
+  "post": 424.95,
+  "last": 424.95,
+  "last_time": 1796247265,
+  "last_session": "post",
+  "fetched": 1796247275
  },
  "KRW=X": {
   "symbol": "KRW=X",
   "currency": "KRW",
   "name": "USD/KRW",
-  "regular": 1325.83,
-  "regular_time": 1796197004,
+  "regular": 1325.37,
+  "regular_time": 1796247267,
   "prev_close": 1328.38,
   "pre": null,
   "post": null,
-  "last": 1325.83,
-  "last_time": 1796197004,
+  "last": 1325.37,
+  "last_time": 1796247267,
   "last_session": "regular",
-  "fetched": 1796197008
+  "fetched": 1796247278
  },
  "QQQ": {
   "symbol": "QQQ",
   "currency": "USD",
   "name": "Invesco QQQ Trust",
-  "regular": 670.01,
-  "regular_time": 1796158801,
-  "prev_close": 658.15,
-  "pre": null,
-  "post": null,
-  "last": 670.01,
-  "last_time": 1796158801,
-  "last_session": "regular",
-  "fetched": 1796197007
+  "regular": 666.26,
+  "regular_time": 1796245200,
+  "prev_close": 670.12335,
+  "pre": 665.44,
+  "post": 665.27,
+  "last": 665.27,
+  "last_time": 1796247259,
+  "last_session": "post",
+  "fetched": 1796247275
  },
  "SPY": {
   "symbol": "SPY",
   "currency": "USD",
   "name": "State Street SPDR S&P 500 ETF Trust",
-  "regular": 739.05,
-  "regular_time": 1796158800,
-  "prev_close": 732.92,
-  "pre": null,
-  "post": null,
-  "last": 739.05,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197007
+  "regular": 738.86,
+  "regular_time": 1796245200,
+  "prev_close": 739.05,
+  "pre": 739.47,
+  "post": 738.3199,
+  "last": 738.3199,
+  "last_time": 1796247250,
+  "last_session": "post",
+  "fetched": 1796247276
  },
  "^TNX": {
   "symbol": "^TNX",
   "currency": "USD",
   "name": "CBOE Interest Rate 10 Year T Note",
-  "regular": 5.054,
-  "regular_time": 1796155195,
-  "prev_close": 4.923,
+  "regular": 5.076,
+  "regular_time": 1796241594,
+  "prev_close": 5.054,
   "pre": null,
   "post": null,
-  "last": 5.054,
-  "last_time": 1796155195,
+  "last": 5.076,
+  "last_time": 1796241540,
   "last_session": "regular",
-  "fetched": 1796197008
+  "fetched": 1796247278
  },
  "CL=F": {
   "symbol": "CL=F",
   "currency": "USD",
   "name": "Crude Oil Jan 27",
-  "regular": 87.38,
-  "regular_time": 1796196403,
+  "regular": 87.49,
+  "regular_time": 1796246675,
   "prev_close": 86.41,
   "pre": null,
   "post": null,
-  "last": 87.38,
-  "last_time": 1796196403,
+  "last": 87.49,
+  "last_time": 1796246675,
   "last_session": "regular",
-  "fetched": 1796197008
+  "fetched": 1796247278
  },
  "GC=F": {
   "symbol": "GC=F",
   "currency": "USD",
   "name": "Gold Feb 27",
-  "regular": 3633.0,
-  "regular_time": 1796196407,
+  "regular": 3685.0,
+  "regular_time": 1796246668,
   "prev_close": 3627.7,
   "pre": null,
   "post": null,
-  "last": 3633.0,
-  "last_time": 1796196407,
+  "last": 3685.0,
+  "last_time": 1796246668,
   "last_session": "regular",
-  "fetched": 1796197008
+  "fetched": 1796247278
  },
  "DBC": {
   "symbol": "DBC",
   "currency": "USD",
   "name": "Invesco DB Commodity Index Tracking Fund",
-  "regular": 29.92,
-  "regular_time": 1796158800,
-  "prev_close": 29.37,
-  "pre": null,
+  "regular": 30.2,
+  "regular_time": 1796245200,
+  "prev_close": 29.92,
+  "pre": 30.214,
   "post": null,
-  "last": 29.92,
-  "last_time": 1796158800,
+  "last": 30.2,
+  "last_time": 1796245140,
   "last_session": "regular",
-  "fetched": 1796197008
+  "fetched": 1796247278
  },
  "MANA": {
   "symbol": "MANA",
   "currency": "USD",
   "name": "Grayscale Decentraland Trust",
-  "regular": 0.449,
-  "regular_time": 1796158800,
-  "prev_close": 0.449,
+  "regular": 0.4699,
+  "regular_time": 1796239629,
+  "prev_close": 0.4494,
   "pre": null,
   "post": null,
-  "last": 0.449,
-  "last_time": 1796158800,
+  "last": 0.4699,
+  "last_time": 1796239620,
   "last_session": "regular",
-  "fetched": 1796197007
+  "fetched": 1796247276
  },
  "AAPL": {
   "symbol": "AAPL",
   "currency": "USD",
   "name": "Apple Inc.",
-  "regular": 351.19,
-  "regular_time": 1796158801,
-  "prev_close": 354.0,
-  "pre": null,
-  "post": null,
-  "last": 351.19,
-  "last_time": 1796158801,
-  "last_session": "regular",
-  "fetched": 1796197007
+  "regular": 350.95,
+  "regular_time": 1796245201,
+  "prev_close": 351.19,
+  "pre": 352.1,
+  "post": 350.881,
+  "last": 350.881,
+  "last_time": 1796247189,
+  "last_session": "post",
+  "fetched": 1796247276
  },
  "SMH": {
   "symbol": "SMH",
   "currency": "USD",
   "name": "VanEck Semiconductor ETF",
-  "regular": 467.13,
-  "regular_time": 1796158801,
-  "prev_close": 449.22,
-  "pre": null,
-  "post": null,
-  "last": 467.13,
-  "last_time": 1796158801,
-  "last_session": "regular",
-  "fetched": 1796197007
+  "regular": 455.42,
+  "regular_time": 1796245200,
+  "prev_close": 467.13,
+  "pre": 457.72,
+  "post": 454.7,
+  "last": 454.7,
+  "last_time": 1796247270,
+  "last_session": "post",
+  "fetched": 1796247276
  },
  "GLD": {
   "symbol": "GLD",
   "currency": "USD",
   "name": "SPDR Gold Shares",
-  "regular": 330.62,
-  "regular_time": 1796158800,
-  "prev_close": 332.15,
-  "pre": null,
-  "post": null,
-  "last": 330.62,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197007
+  "regular": 335.41,
+  "regular_time": 1796245200,
+  "prev_close": 330.62,
+  "pre": 334.26,
+  "post": 335.31,
+  "last": 335.31,
+  "last_time": 1796247155,
+  "last_session": "post",
+  "fetched": 1796247277
  },
  "EWY": {
   "symbol": "EWY",
   "currency": "USD",
   "name": "iShares MSCI South Korea ETF",
-  "regular": 149.04,
-  "regular_time": 1796158800,
-  "prev_close": 144.75,
-  "pre": null,
-  "post": null,
-  "last": 149.04,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197007
+  "regular": 148.3,
+  "regular_time": 1796245200,
+  "prev_close": 149.04,
+  "pre": 147.36,
+  "post": 148.03,
+  "last": 148.03,
+  "last_time": 1796247149,
+  "last_session": "post",
+  "fetched": 1796247277
  },
  "SCHD": {
   "symbol": "SCHD",
   "currency": "USD",
   "name": "Schwab U.S. Dividend Equity ETF",
-  "regular": 35.33,
-  "regular_time": 1796158800,
-  "prev_close": 35.44,
-  "pre": null,
-  "post": null,
-  "last": 35.33,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197008
+  "regular": 35.6,
+  "regular_time": 1796245200,
+  "prev_close": 35.33,
+  "pre": 35.5399,
+  "post": 35.6398,
+  "last": 35.6398,
+  "last_time": 1796247119,
+  "last_session": "post",
+  "fetched": 1796247277
  },
  "SOXX": {
   "symbol": "SOXX",
   "currency": "USD",
   "name": "iShares Semiconductor ETF",
-  "regular": 144.86,
-  "regular_time": 1796158800,
-  "prev_close": 137.91,
-  "pre": null,
-  "post": null,
-  "last": 144.86,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197008
+  "regular": 141.16,
+  "regular_time": 1796245200,
+  "prev_close": 144.86,
+  "pre": 141.7,
+  "post": 140.95,
+  "last": 140.95,
+  "last_time": 1796247233,
+  "last_session": "post",
+  "fetched": 1796247277
  },
  "VTV": {
   "symbol": "VTV",
   "currency": "USD",
   "name": "Vanguard Morningstar Value ETF",
-  "regular": 223.84,
-  "regular_time": 1796158800,
-  "prev_close": 223.3,
-  "pre": null,
-  "post": null,
-  "last": 223.84,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197009
+  "regular": 225.14,
+  "regular_time": 1796245200,
+  "prev_close": 223.84,
+  "pre": 225.0,
+  "post": 225.14,
+  "last": 225.14,
+  "last_time": 1796245200,
+  "last_session": "post",
+  "fetched": 1796247279
  },
  "USMV": {
   "symbol": "USMV",
   "currency": "USD",
   "name": "iShares MSCI USA Min Vol Factor ETF",
-  "regular": 102.29,
-  "regular_time": 1796158800,
-  "prev_close": 102.23,
+  "regular": 102.93,
+  "regular_time": 1796245200,
+  "prev_close": 102.29,
   "pre": null,
-  "post": null,
-  "last": 102.29,
-  "last_time": 1796158800,
-  "last_session": "regular",
-  "fetched": 1796197009
+  "post": 102.94,
+  "last": 102.94,
+  "last_time": 1796245283,
+  "last_session": "post",
+  "fetched": 1796247279
  },
  "GPCR": {
   "symbol": "GPCR",
   "currency": "USD",
   "name": "Structure Therapeutics Inc.",
-  "regular": 19.14,
-  "regular_time": 1796158801,
-  "prev_close": 19.21,
-  "pre": null,
-  "post": null,
-  "last": 19.14,
-  "last_time": 1796158801,
-  "last_session": "regular",
-  "fetched": 1796197008
+  "regular": 19.98,
+  "regular_time": 1796245201,
+  "prev_close": 19.14,
+  "pre": 19.3,
+  "post": 19.98,
+  "last": 19.98,
+  "last_time": 1796245200,
+  "last_session": "post",
+  "fetched": 1796247277
  },
  "005930.KS": {
   "symbol": "005930.KS",
@@ -301,11 +301,11 @@
   "regular_time": 1796193018,
   "prev_close": 193200.0,
   "pre": null,
-  "post": 195500.0,
+  "post": null,
   "last": 195500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193018,
+  "last_session": "regular",
+  "fetched": 1796247280
  },
  "000660.KS": {
   "symbol": "000660.KS",
@@ -315,11 +315,11 @@
   "regular_time": 1796193020,
   "prev_close": 1260000.0,
   "pre": null,
-  "post": 1291000.0,
+  "post": null,
   "last": 1291000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193020,
+  "last_session": "regular",
+  "fetched": 1796247280
  },
  "373220.KS": {
   "symbol": "373220.KS",
@@ -329,11 +329,11 @@
   "regular_time": 1796193017,
   "prev_close": 322500.0,
   "pre": null,
-  "post": 319500.0,
+  "post": null,
   "last": 319500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193017,
+  "last_session": "regular",
+  "fetched": 1796247280
  },
  "207940.KS": {
   "symbol": "207940.KS",
@@ -343,11 +343,11 @@
   "regular_time": 1796193025,
   "prev_close": 1300000.0,
   "pre": null,
-  "post": 1305000.0,
+  "post": null,
   "last": 1305000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193025,
+  "last_session": "regular",
+  "fetched": 1796247280
  },
  "005380.KS": {
   "symbol": "005380.KS",
@@ -357,11 +357,11 @@
   "regular_time": 1796193019,
   "prev_close": 280000.0,
   "pre": null,
-  "post": 273500.0,
+  "post": null,
   "last": 273500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193019,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "000270.KS": {
   "symbol": "000270.KS",
@@ -371,11 +371,11 @@
   "regular_time": 1796193005,
   "prev_close": 98700.0,
   "pre": null,
-  "post": 98200.0,
+  "post": null,
   "last": 98200.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193005,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "068270.KS": {
   "symbol": "068270.KS",
@@ -385,11 +385,11 @@
   "regular_time": 1796193018,
   "prev_close": 222500.0,
   "pre": null,
-  "post": 222500.0,
+  "post": null,
   "last": 222500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197010
+  "last_time": 1796193018,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "005490.KS": {
   "symbol": "005490.KS",
@@ -399,11 +399,11 @@
   "regular_time": 1796193008,
   "prev_close": 261000.0,
   "pre": null,
-  "post": 259000.0,
+  "post": null,
   "last": 259000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193008,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "035420.KS": {
   "symbol": "035420.KS",
@@ -413,11 +413,11 @@
   "regular_time": 1796193023,
   "prev_close": 164600.0,
   "pre": null,
-  "post": 166200.0,
+  "post": null,
   "last": 166200.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193023,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "035720.KS": {
   "symbol": "035720.KS",
@@ -427,11 +427,11 @@
   "regular_time": 1796193015,
   "prev_close": 31000.0,
   "pre": null,
-  "post": 31350.0,
+  "post": null,
   "last": 31350.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193015,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "051910.KS": {
   "symbol": "051910.KS",
@@ -441,11 +441,11 @@
   "regular_time": 1796193016,
   "prev_close": 225000.0,
   "pre": null,
-  "post": 222000.0,
+  "post": null,
   "last": 222000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193016,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "006400.KS": {
   "symbol": "006400.KS",
@@ -455,11 +455,11 @@
   "regular_time": 1796193003,
   "prev_close": 474500.0,
   "pre": null,
-  "post": 464500.0,
+  "post": null,
   "last": 464500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193003,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "105560.KS": {
   "symbol": "105560.KS",
@@ -469,11 +469,11 @@
   "regular_time": 1796193029,
   "prev_close": 150100.0,
   "pre": null,
-  "post": 148300.0,
+  "post": null,
   "last": 148300.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193029,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "055550.KS": {
   "symbol": "055550.KS",
@@ -483,11 +483,11 @@
   "regular_time": 1796193019,
   "prev_close": 87500.0,
   "pre": null,
-  "post": 87500.0,
+  "post": null,
   "last": 87500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193019,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "086790.KS": {
   "symbol": "086790.KS",
@@ -497,11 +497,11 @@
   "regular_time": 1796193008,
   "prev_close": 121100.0,
   "pre": null,
-  "post": 120800.0,
+  "post": null,
   "last": 120800.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193008,
+  "last_session": "regular",
+  "fetched": 1796247281
  },
  "316140.KS": {
   "symbol": "316140.KS",
@@ -511,11 +511,11 @@
   "regular_time": 1796193015,
   "prev_close": 31300.0,
   "pre": null,
-  "post": 31500.0,
+  "post": null,
   "last": 31500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193015,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "024110.KS": {
   "symbol": "024110.KS",
@@ -525,11 +525,11 @@
   "regular_time": 1796193021,
   "prev_close": 18950.0,
   "pre": null,
-  "post": 19040.0,
+  "post": null,
   "last": 19040.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193021,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "012330.KS": {
   "symbol": "012330.KS",
@@ -539,11 +539,11 @@
   "regular_time": 1796193030,
   "prev_close": 343000.0,
   "pre": null,
-  "post": 336000.0,
+  "post": null,
   "last": 336000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193030,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "028260.KS": {
   "symbol": "028260.KS",
@@ -553,11 +553,11 @@
   "regular_time": 1796193006,
   "prev_close": 284000.0,
   "pre": null,
-  "post": 289500.0,
+  "post": null,
   "last": 289500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193006,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "066570.KS": {
   "symbol": "066570.KS",
@@ -567,11 +567,11 @@
   "regular_time": 1796193012,
   "prev_close": 152700.0,
   "pre": null,
-  "post": 151700.0,
+  "post": null,
   "last": 151700.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193012,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "003550.KS": {
   "symbol": "003550.KS",
@@ -581,11 +581,11 @@
   "regular_time": 1796193025,
   "prev_close": 93100.0,
   "pre": null,
-  "post": 93400.0,
+  "post": null,
   "last": 93400.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193025,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "032830.KS": {
   "symbol": "032830.KS",
@@ -595,11 +595,11 @@
   "regular_time": 1796193030,
   "prev_close": 274500.0,
   "pre": null,
-  "post": 280000.0,
+  "post": null,
   "last": 280000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197011
+  "last_time": 1796193030,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "000810.KS": {
   "symbol": "000810.KS",
@@ -609,11 +609,11 @@
   "regular_time": 1796193011,
   "prev_close": 566000.0,
   "pre": null,
-  "post": 570000.0,
+  "post": null,
   "last": 570000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193011,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "015760.KS": {
   "symbol": "015760.KS",
@@ -623,11 +623,11 @@
   "regular_time": 1796193014,
   "prev_close": 26750.0,
   "pre": null,
-  "post": 26250.0,
+  "post": null,
   "last": 26250.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193014,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "017670.KS": {
   "symbol": "017670.KS",
@@ -637,11 +637,11 @@
   "regular_time": 1796193002,
   "prev_close": 67100.0,
   "pre": null,
-  "post": 69300.0,
+  "post": null,
   "last": 69300.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193002,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "030200.KS": {
   "symbol": "030200.KS",
@@ -651,11 +651,11 @@
   "regular_time": 1796193022,
   "prev_close": 43600.0,
   "pre": null,
-  "post": 44100.0,
+  "post": null,
   "last": 44100.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193022,
+  "last_session": "regular",
+  "fetched": 1796247282
  },
  "034730.KS": {
   "symbol": "034730.KS",
@@ -665,11 +665,11 @@
   "regular_time": 1796193008,
   "prev_close": 549000.0,
   "pre": null,
-  "post": 554000.0,
+  "post": null,
   "last": 554000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193008,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "096770.KS": {
   "symbol": "096770.KS",
@@ -679,11 +679,11 @@
   "regular_time": 1796193008,
   "prev_close": 98100.0,
   "pre": null,
-  "post": 96800.0,
+  "post": null,
   "last": 96800.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193008,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "009150.KS": {
   "symbol": "009150.KS",
@@ -693,11 +693,11 @@
   "regular_time": 1796193007,
   "prev_close": 941000.0,
   "pre": null,
-  "post": 995000.0,
+  "post": null,
   "last": 995000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193007,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "018260.KS": {
   "symbol": "018260.KS",
@@ -707,11 +707,11 @@
   "regular_time": 1796193019,
   "prev_close": 214500.0,
   "pre": null,
-  "post": 216000.0,
+  "post": null,
   "last": 216000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193019,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "012450.KS": {
   "symbol": "012450.KS",
@@ -721,11 +721,11 @@
   "regular_time": 1796193011,
   "prev_close": 689000.0,
   "pre": null,
-  "post": 695000.0,
+  "post": null,
   "last": 695000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193011,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "329180.KS": {
   "symbol": "329180.KS",
@@ -735,11 +735,11 @@
   "regular_time": 1796193011,
   "prev_close": 259500.0,
   "pre": null,
-  "post": 261500.0,
+  "post": null,
   "last": 261500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193011,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "009540.KS": {
   "symbol": "009540.KS",
@@ -749,11 +749,11 @@
   "regular_time": 1796193009,
   "prev_close": 240000.0,
   "pre": null,
-  "post": 242500.0,
+  "post": null,
   "last": 242500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193009,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "011200.KS": {
   "symbol": "011200.KS",
@@ -763,11 +763,11 @@
   "regular_time": 1796193010,
   "prev_close": 22950.0,
   "pre": null,
-  "post": 23300.0,
+  "post": null,
   "last": 23300.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193010,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "003670.KS": {
   "symbol": "003670.KS",
@@ -777,11 +777,11 @@
   "regular_time": 1796193027,
   "prev_close": 185700.0,
   "pre": null,
-  "post": 184500.0,
+  "post": null,
   "last": 184500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197012
+  "last_time": 1796193027,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "247540.KS": {
   "symbol": "247540.KS",
@@ -795,7 +795,7 @@
   "last": 194000.0,
   "last_time": 1721419200,
   "last_session": "regular",
-  "fetched": 1796197013
+  "fetched": 1796247283
  },
  "086520.KQ": {
   "symbol": "086520.KQ",
@@ -805,11 +805,11 @@
   "regular_time": 1796193011,
   "prev_close": 73900.0,
   "pre": null,
-  "post": 72500.0,
+  "post": null,
   "last": 72500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193011,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "042700.KS": {
   "symbol": "042700.KS",
@@ -819,11 +819,11 @@
   "regular_time": 1796193012,
   "prev_close": 173400.0,
   "pre": null,
-  "post": 176500.0,
+  "post": null,
   "last": 176500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193012,
+  "last_session": "regular",
+  "fetched": 1796247283
  },
  "259960.KS": {
   "symbol": "259960.KS",
@@ -833,11 +833,11 @@
   "regular_time": 1796193010,
   "prev_close": 207500.0,
   "pre": null,
-  "post": 202000.0,
+  "post": null,
   "last": 202000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193010,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "036570.KS": {
   "symbol": "036570.KS",
@@ -847,11 +847,11 @@
   "regular_time": 1796193010,
   "prev_close": 185300.0,
   "pre": null,
-  "post": 188900.0,
+  "post": null,
   "last": 188900.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193010,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "251270.KS": {
   "symbol": "251270.KS",
@@ -861,11 +861,11 @@
   "regular_time": 1796193027,
   "prev_close": 30600.0,
   "pre": null,
-  "post": 31150.0,
+  "post": null,
   "last": 31150.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193027,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "352820.KS": {
   "symbol": "352820.KS",
@@ -875,11 +875,11 @@
   "regular_time": 1796193005,
   "prev_close": 185300.0,
   "pre": null,
-  "post": 185100.0,
+  "post": null,
   "last": 185100.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193005,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "090430.KS": {
   "symbol": "090430.KS",
@@ -889,11 +889,11 @@
   "regular_time": 1796193018,
   "prev_close": 139000.0,
   "pre": null,
-  "post": 142900.0,
+  "post": null,
   "last": 142900.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193018,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "097950.KS": {
   "symbol": "097950.KS",
@@ -903,11 +903,11 @@
   "regular_time": 1796193010,
   "prev_close": 186000.0,
   "pre": null,
-  "post": 188100.0,
+  "post": null,
   "last": 188100.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193010,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "010130.KS": {
   "symbol": "010130.KS",
@@ -917,11 +917,11 @@
   "regular_time": 1796193010,
   "prev_close": 828000.0,
   "pre": null,
-  "post": 824000.0,
+  "post": null,
   "last": 824000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193010,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "011170.KS": {
   "symbol": "011170.KS",
@@ -931,11 +931,11 @@
   "regular_time": 1796193025,
   "prev_close": 44850.0,
   "pre": null,
-  "post": 44500.0,
+  "post": null,
   "last": 44500.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193025,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "010950.KS": {
   "symbol": "010950.KS",
@@ -945,11 +945,11 @@
   "regular_time": 1796193023,
   "prev_close": 103200.0,
   "pre": null,
-  "post": 100900.0,
+  "post": null,
   "last": 100900.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193023,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "034020.KS": {
   "symbol": "034020.KS",
@@ -959,11 +959,11 @@
   "regular_time": 1796193015,
   "prev_close": 48500.0,
   "pre": null,
-  "post": 48700.0,
+  "post": null,
   "last": 48700.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193015,
+  "last_session": "regular",
+  "fetched": 1796247284
  },
  "064350.KS": {
   "symbol": "064350.KS",
@@ -973,11 +973,11 @@
   "regular_time": 1796193019,
   "prev_close": 67500.0,
   "pre": null,
-  "post": 68300.0,
+  "post": null,
   "last": 68300.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197013
+  "last_time": 1796193019,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "047810.KS": {
   "symbol": "047810.KS",
@@ -987,11 +987,11 @@
   "regular_time": 1796193030,
   "prev_close": 108300.0,
   "pre": null,
-  "post": 108900.0,
+  "post": null,
   "last": 108900.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193030,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "033780.KS": {
   "symbol": "033780.KS",
@@ -1001,11 +1001,11 @@
   "regular_time": 1796193011,
   "prev_close": 171500.0,
   "pre": null,
-  "post": 170400.0,
+  "post": null,
   "last": 170400.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193011,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "323410.KS": {
   "symbol": "323410.KS",
@@ -1015,11 +1015,11 @@
   "regular_time": 1796193013,
   "prev_close": 23200.0,
   "pre": null,
-  "post": 23150.0,
+  "post": null,
   "last": 23150.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193013,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "377300.KS": {
   "symbol": "377300.KS",
@@ -1029,11 +1029,11 @@
   "regular_time": 1796193020,
   "prev_close": 34300.0,
   "pre": null,
-  "post": 34900.0,
+  "post": null,
   "last": 34900.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193020,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "302440.KS": {
   "symbol": "302440.KS",
@@ -1043,11 +1043,11 @@
   "regular_time": 1796193023,
   "prev_close": 39650.0,
   "pre": null,
-  "post": 39000.0,
+  "post": null,
   "last": 39000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193023,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "196170.KQ": {
   "symbol": "196170.KQ",
@@ -1057,11 +1057,11 @@
   "regular_time": 1796193013,
   "prev_close": 190800.0,
   "pre": null,
-  "post": 189800.0,
+  "post": null,
   "last": 189800.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193013,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "028300.KQ": {
   "symbol": "028300.KQ",
@@ -1071,11 +1071,11 @@
   "regular_time": 1796193008,
   "prev_close": 29850.0,
   "pre": null,
-  "post": 29350.0,
+  "post": null,
   "last": 29350.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193008,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "005935.KS": {
   "symbol": "005935.KS",
@@ -1085,11 +1085,11 @@
   "regular_time": 1796193012,
   "prev_close": 157900.0,
   "pre": null,
-  "post": 158800.0,
+  "post": null,
   "last": 158800.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193012,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "000100.KS": {
   "symbol": "000100.KS",
@@ -1099,11 +1099,11 @@
   "regular_time": 1796193018,
   "prev_close": 80900.0,
   "pre": null,
-  "post": 79700.0,
+  "post": null,
   "last": 79700.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193018,
+  "last_session": "regular",
+  "fetched": 1796247285
  },
  "128940.KS": {
   "symbol": "128940.KS",
@@ -1113,11 +1113,11 @@
   "regular_time": 1796193015,
   "prev_close": 491000.0,
   "pre": null,
-  "post": 494000.0,
+  "post": null,
   "last": 494000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193015,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "042660.KS": {
   "symbol": "042660.KS",
@@ -1127,11 +1127,11 @@
   "regular_time": 1796193008,
   "prev_close": 48200.0,
   "pre": null,
-  "post": 49150.0,
+  "post": null,
   "last": 49150.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193008,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "267260.KS": {
   "symbol": "267260.KS",
@@ -1141,11 +1141,11 @@
   "regular_time": 1796193022,
   "prev_close": 480000.0,
   "pre": null,
-  "post": 493000.0,
+  "post": null,
   "last": 493000.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193022,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "010140.KS": {
   "symbol": "010140.KS",
@@ -1155,11 +1155,11 @@
   "regular_time": 1796193011,
   "prev_close": 16130.0,
   "pre": null,
-  "post": 16200.0,
+  "post": null,
   "last": 16200.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193011,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "010170.KQ": {
   "symbol": "010170.KQ",
@@ -1169,11 +1169,11 @@
   "regular_time": 1796193027,
   "prev_close": 14150.0,
   "pre": null,
-  "post": 13690.0,
+  "post": null,
   "last": 13690.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193027,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "073490.KQ": {
   "symbol": "073490.KQ",
@@ -1183,11 +1183,11 @@
   "regular_time": 1796193014,
   "prev_close": 46850.0,
   "pre": null,
-  "post": 46100.0,
+  "post": null,
   "last": 46100.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197014
+  "last_time": 1796193014,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "081180.KQ": {
   "symbol": "081180.KQ",
@@ -1197,11 +1197,11 @@
   "regular_time": 1796193030,
   "prev_close": 4845.0,
   "pre": null,
-  "post": 4880.0,
+  "post": null,
   "last": 4880.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197015
+  "last_time": 1796193030,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "001440.KS": {
   "symbol": "001440.KS",
@@ -1211,11 +1211,11 @@
   "regular_time": 1796193027,
   "prev_close": 19400.0,
   "pre": null,
-  "post": 20250.0,
+  "post": null,
   "last": 20250.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197015
+  "last_time": 1796193027,
+  "last_session": "regular",
+  "fetched": 1796247286
  },
  "298380.KQ": {
   "symbol": "298380.KQ",
@@ -1225,10 +1225,10 @@
   "regular_time": 1796193016,
   "prev_close": 48100.0,
   "pre": null,
-  "post": 46700.0,
+  "post": null,
   "last": 46700.0,
-  "last_time": 1796191200,
-  "last_session": "post",
-  "fetched": 1796197015
+  "last_time": 1796193016,
+  "last_session": "regular",
+  "fetched": 1796247286
  }
 }
